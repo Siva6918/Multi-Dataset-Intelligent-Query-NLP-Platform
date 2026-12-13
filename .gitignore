@@ -1,0 +1,49 @@
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Datasets & local database files (never commit datasets > 50MB or generated indexes)
+data/
+*.csv
+*.tsv
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+*.npy
+*.npz
+
+# Model weights & ONNX artifacts (never commit model weights)
+models/
+*.onnx
+*.onnx.data
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Node / Frontend build artifacts
+node_modules/
+dist/
+build/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
